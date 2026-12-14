@@ -1,0 +1,40 @@
+estacion_id,estacion,latitud,longitud,tipo_estacion,zona,lineas,num_lineas,estacion_principal,distancia_centro_km
+cuba,Intercambiador Cuba,4.7905,-75.7388,intercambiador,occidente,L1|L2|L3,3,1,5.37
+el_viajero,El Viajero,4.796,-75.737,sencilla,occidente,L1|L2|L3,3,1,4.92
+aeropuerto,Aeropuerto,4.8065,-75.733,sencilla,occidente,L1|L2|L3,3,0,4.16
+batallon,Batallón,4.8095,-75.727,sencilla,occidente,L1|L2|L3,3,0,3.45
+maraya,Maraya,4.8118,-75.72,sencilla,occidente,L1|L2|L3,3,0,2.65
+el_jardin,El Jardín,4.805,-75.717,sencilla,sur,L1,1,0,2.49
+ucumari,Ucumarí,4.802,-75.711,sencilla,sur,L1,1,0,2.07
+consota,Consota,4.801,-75.704,sencilla,sur,L1,1,0,1.62
+el_cafetero,El Cafetero,4.803,-75.698,sencilla,sur,L1,1,0,1.16
+centenario,Centenario,4.8055,-75.6935,sencilla,sur,L1,1,0,0.91
+parque_olaya,Parque Olaya,4.808,-75.69,sencilla,sur,L1|MC,2,0,0.9
+ferrocarril,Ferrocarril,4.812,-75.688,sencilla,sur,L1,1,0,0.91
+villavicencio,Villavicencio,4.8185,-75.6895,sencilla,centro,L1|L2,2,0,0.93
+la_popa,La Popa,4.827,-75.688,sencilla,dosquebradas,L1|L2,2,0,1.77
+santa_monica,Santa Mónica,4.832,-75.683,sencilla,dosquebradas,L1|L2,2,0,2.54
+milan,Milán,4.835,-75.679,sencilla,dosquebradas,L1|L2,2,0,3.07
+fundadores,Fundadores,4.838,-75.675,sencilla,dosquebradas,L1|L2,2,0,3.61
+cam,CAM,4.841,-75.672,sencilla,dosquebradas,L1|L2,2,0,4.08
+dosquebradas,Intercambiador Dosquebradas,4.844,-75.669,intercambiador,dosquebradas,L1|L2,2,1,4.55
+turin,Turín,4.813,-75.714,sencilla,pericentro,L2|L3,2,0,1.98
+egoya,Egoyá,4.8135,-75.709,sencilla,pericentro,L2|L3,2,0,1.43
+coliseo,Coliseo,4.814,-75.704,sencilla,pericentro,L2|L3,2,0,0.88
+ormaza,Ormaza,4.8142,-75.7005,sencilla,pericentro,L2|L3,2,0,0.5
+mercados,Mercados,4.8142,-75.6975,sencilla,centro,L2|L3,2,0,0.18
+el_lago,El Lago,4.8135,-75.695,sencilla,centro,L2|L3,2,0,0.12
+otun,Otún,4.816,-75.695,sencilla,centro,L2|L3,2,0,0.32
+victoria,Victoria,4.8165,-75.6928,sencilla,centro,L2|L3,2,0,0.51
+del_cafe,Del Café,4.8172,-75.6908,sencilla,centro,L2|L3,2,0,0.73
+la_libertad,La Libertad,4.8155,-75.6885,sencilla,centro,L3,1,0,0.88
+viaducto,Viaducto,4.814,-75.6893,sencilla,centro,L3,1,0,0.76
+central,Central,4.8128,-75.6915,sencilla,centro,L3,1,0,0.51
+claret,Claret,4.8115,-75.6945,sencilla,centro,L3,1,0,0.27
+canarte,Cañarte,4.8105,-75.6975,sencilla,centro,L3,1,0,0.35
+las_flores,Las Flores,4.81,-75.701,sencilla,centro,L3,1,0,0.66
+banderas,Banderas,4.81,-75.705,sencilla,pericentro,L3,1,0,1.05
+palacio_justicia,Palacio de Justicia,4.8105,-75.71,sencilla,pericentro,L3,1,0,1.57
+la_ruana,La Ruana,4.811,-75.715,sencilla,pericentro,L3,1,0,2.11
+tokio,Tokio,4.8,-75.683,estacion_cable,megacable,MC,1,0,2.07
+villa_santana,Villa Santana,4.7955,-75.6735,estacion_cable,megacable,MC,1,0,3.19
