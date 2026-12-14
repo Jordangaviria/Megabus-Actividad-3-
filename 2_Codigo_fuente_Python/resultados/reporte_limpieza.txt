@@ -1,0 +1,5 @@
+Filas iniciales: 63,303
+Duplicados eliminados: 45
+Filas sin dato de pasajeros (validador caído) eliminadas: 95
+Valores de lluvia faltantes completados con 0 mm: 741
+Filas finales: 63,163

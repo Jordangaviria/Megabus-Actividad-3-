@@ -1,0 +1,17 @@
+clase,regla,soporte,confianza,hoja
+ALTA,es estación principal Y 7 ≤ hora ≤ 20 Y día ≠ domingo,2183,1.0,20
+ALTA,es estación principal Y hora ≤ 6 Y día ≠ domingo,302,0.99,19
+ALTA,es estación principal Y hora ≤ 20 Y día = domingo Y tipo de estación ≠ sencilla,268,1.0,22
+ALTA,es estación principal Y hora ≤ 20 Y día = domingo Y tipo de estación = sencilla,135,0.896,23
+ALTA,es estación principal Y hora ≥ 21 Y tipo de estación = intercambiador Y líneas que la sirven ≤ 2,110,0.9,29
+ALTA,es estación principal Y hora ≥ 21 Y tipo de estación = intercambiador Y líneas que la sirven ≥ 3,109,1.0,30
+ALTA,es estación principal Y hora = 21 Y tipo de estación ≠ intercambiador,60,0.667,26
+BAJA,no es estación principal Y hora ≤ 20 Y zona ≠ centro Y líneas que la sirven ≤ 1,10591,0.687,4
+BAJA,no es estación principal Y hora ≤ 9 Y zona = centro,3509,0.739,7
+BAJA,no es estación principal Y hora ≥ 21 Y zona ≠ centro Y estación ≠ Egoyá,2526,0.994,11
+BAJA,no es estación principal Y hora = 21 Y zona = centro,732,0.806,14
+BAJA,no es estación principal Y hora ≥ 22 Y zona = centro,588,0.993,15
+BAJA,no es estación principal Y hora ≥ 21 Y zona ≠ centro Y estación = Egoyá,110,0.827,12
+MEDIA,no es estación principal Y hora ≤ 20 Y zona ≠ centro Y líneas que la sirven ≥ 2,12511,0.507,5
+MEDIA,no es estación principal Y 10 ≤ hora ≤ 20 Y zona = centro,8036,0.607,8
+MEDIA,es estación principal Y hora ≥ 22 Y tipo de estación ≠ intercambiador,48,0.792,27
