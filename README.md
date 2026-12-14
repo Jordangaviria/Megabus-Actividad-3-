@@ -15,7 +15,7 @@
 | Documento con la descripción de los datos | `3_Descripcion_de_los_datos.pdf` |
 | Documento con las pruebas realizadas | `4_Documento_de_pruebas.pdf` (47 pruebas en `2_Codigo_fuente_Python/tests/`) |
 | Mapa conceptual | `6_Mapa_conceptual.pdf` |
-
+| Video explicativo (4 min 4 s) | [Ver en Google Drive](https://drive.google.com/file/d/1E2u7qM1dOEgQOFFx8ANLTMgSqW1K6ueb/view?usp=sharing) |
 ## Cómo ejecutarlo
 
 ```bash
