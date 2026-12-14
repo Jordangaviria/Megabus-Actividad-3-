@@ -25,4 +25,3 @@ python main.py entrenar
 python -m unittest -v
 ```
 
-También se puede abrir el cuaderno `2_Codigo_fuente_Python/Actividad3_Megabus_aprendizaje_supervisado.ipynb` en Google Colab. Más detalle en `2_Codigo_fuente_Python/README.md`.
